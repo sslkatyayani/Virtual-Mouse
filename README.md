@@ -11,7 +11,7 @@ It combines MediaPipe, PyAutoGUI, Pycaw, and screen_brightness_control for a ful
 -Drag files or windows using a fist gesture.
 -Scroll using a V-sign gesture.
 -Adjust system volume and brightness using gestures.
--Take screenshots using 4 fingers.
+-Take screenshots.
 -Real-time FPS display.
 -Small resizable webcam preview window.
 
